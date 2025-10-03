@@ -1,2 +1,4 @@
 venv/
 todo.md
+distilbert_sentiment_model/
+results/
